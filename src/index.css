@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+
+
+/* Hide scrollbar for Chrome, Safari, Edge */
+::-webkit-scrollbar {
+  display: none;
+}
+
+html{
+    font-family: 'Poppins', sans-serif;
+    scrollbar-width: none;
+}
+
+html, body {
+    height: 100%;
+}
+
+body{
+    margin: 0;
+    overflow-x: hidden;
+    -ms-overflow-style: none; /* IE/old Edge */
+}
